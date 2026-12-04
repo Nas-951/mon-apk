@@ -23,6 +23,9 @@ jobs:
       - name: Créer le projet Android
         run: npx cap add android
 
+      - name: Générer l'icône
+        run: npx capacitor-assets generate --android
+
       - name: Synchroniser le HTML
         run: npx cap sync android
 
@@ -43,4 +46,3 @@ jobs:
         with:
           name: mon-apk
           path: android/app/build/outputs/apk/debug/app-debug.apk
-
